@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chapter 1 — The Ledger Problem</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="lab">
+  <h2>📜 Chapter 1 — The Ledger Problem</h2>
+
+  <p class="story">
+    You are building digital money.  
+    Start by tracking balances in a simple ledger.
+  </p>
+
+  <h3>Ledger</h3>
+  <table id="ledger">
+    <tr><th>User</th><th>Balance</th></tr>
+    <tr><td>Alice</td><td id="a">100</td></tr>
+    <tr><td>Bob</td><td id="b">100</td></tr>
+  </table>
+
+  <h3>Send Transaction</h3>
+  <select id="from">
+    <option value="a">Alice</option>
+    <option value="b">Bob</option>
+  </select>
+
+  →
+  <select id="to">
+    <option value="a">Alice</option>
+    <option value="b">Bob</option>
+  </select>
+
+  Amount:
+  <input id="amt" type="number" value="30">
+
+  <button onclick="send()">Send</button>
+
+  <h3>Admin Control (Central Server)</h3>
+  <p>You can edit balances directly.</p>
+
+  <button onclick="cheat()">Change Balances</button>
+
+  <p id="msg"></p>
+
+  <button id="next" onclick="unlock()" style="display:none;">
+    ➡ Continue
+  </button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
